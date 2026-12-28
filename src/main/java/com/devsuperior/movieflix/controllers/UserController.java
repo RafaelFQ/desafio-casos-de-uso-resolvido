@@ -17,7 +17,7 @@ public class UserController {
 	@Autowired
 	private UserService service;
 	
-    @PreAuthorize("hasAnyRole('VISITOR', 'MEMBER')")
+	@PreAuthorize("hasAnyRole('VISITOR', 'MEMBER')")
 	@GetMapping(value = "/profile")
 	public ResponseEntity<UserDTO> getProfile() {
 		UserDTO dto = service.getProfile();
