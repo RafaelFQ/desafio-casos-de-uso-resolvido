@@ -18,8 +18,6 @@ O objetivo foi analisar a suíte de testes disponibilizada (`GenreControllerIT`,
 ## 🧩 Modelo de Domínio
 <img width="944" height="465" alt="image" src="https://github.com/user-attachments/assets/4043a17c-9d7a-48f1-99ad-254fbb82e995" />
 ```
-*(Dica: assim como no Event City, você pode arrastar a imagem do diagrama UML do MovieFlix direto no editor do GitHub para substituir o bloco acima pela imagem).*
-
 ---
 
 ## 📌 Requisitos e Cenários Implementados
